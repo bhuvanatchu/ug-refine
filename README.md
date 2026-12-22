@@ -1,7 +1,7 @@
 # Lightweight per-Gaussian uncertainty for feed-forward 3D Gaussian splatting
 
 Code for the paper *"Lightweight per-Gaussian uncertainty for feed-forward 3D Gaussian splatting from sparse views"*
-by Kamaleshwar Thangavelu, Bhuvanavathi Boopathi and Malathi Salejangal Yallappa.
+by Kamaleshwar Thangavelu and Bhuvanavathi Boopathi.
 
 A small head (about 5,000 parameters) predicts an uncertainty value for every Gaussian produced by a frozen
 feed-forward model (AnySplat), from cross-view depth and colour consistency. The uncertainty is rendered into
